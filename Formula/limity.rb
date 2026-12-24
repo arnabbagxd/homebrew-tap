@@ -1,8 +1,8 @@
 class Limity < Formula
   desc "Menu bar app that shows how much of your AI tool limits is left"
   homepage "https://github.com/arnabbagxd/Limity"
-  url "https://github.com/arnabbagxd/Limity/archive/refs/tags/v2.1.tar.gz"
-  sha256 "227babc430be95c24a6394b79bacc5a4d4f37cbe20d76a55ac8573e54cf30ec4"
+  url "https://github.com/arnabbagxd/Limity/archive/refs/tags/v2.1.1.tar.gz"
+  sha256 "2982024754a5a895dad5d3522172cfce1a9446c6735f9b3c5ad891b6c3ab5188"
   license "MIT"
 
   # Limity runs on macOS 14, but building it needs Swift 6.2 (Xcode 26 or its
